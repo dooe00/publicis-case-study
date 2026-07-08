@@ -1,5 +1,16 @@
 name: Zpracovani mesicnich dat (Meta/Google/TikTok)
 
+permissions:
+  contents: write
+
+on:
+  push:
+    paths:
+      - "data/**"
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 1 * *"
+
 on:
   push:
     paths:
