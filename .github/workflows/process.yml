@@ -11,14 +11,6 @@ on:
   schedule:
     - cron: "0 6 1 * *"
 
-on:
-  push:
-    paths:
-      - "data/**"
-  workflow_dispatch:
-  schedule:
-    - cron: "0 6 1 * *"
-
 jobs:
   process-data:
     runs-on: ubuntu-latest
