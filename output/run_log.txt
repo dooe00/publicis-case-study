@@ -1,8 +1,10 @@
-=== Beh pipeline: 2026-07-08T16:33:34 ===
+=== Beh pipeline: 2026-07-08T16:40:20 ===
 Pouzity kurz EUR/CZK: 24.2
 
 Zpracovavam platformu: Meta...
   Nacten soubor: meta_ads_export.xlsx (360 radku)
+  Nacten soubor: meta_ads_export_test.xlsx (360 radku)
+  INFO (Meta): odstraneno 360 presne duplicitnich radku.
   -> 360 radku po vycisteni
 
 Zpracovavam platformu: Google...
