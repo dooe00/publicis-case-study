@@ -1,0 +1,29 @@
+=== Beh pipeline: 2026-07-08T18:07:16 ===
+Pouzity kurz EUR/CZK: 24.2
+
+Zpracovavam platformu: Meta...
+  Nacten soubor: meta_ads_export.xlsx (360 radku)
+  -> 360 radku po vycisteni
+
+Zpracovavam platformu: Google...
+  Nacten soubor: google_ads_export.xlsx (569 radku)
+  VAROVANI (Google): 1 radku ma neceke cislo ve sloupci Kliky - nahrazeno null.
+  -> 569 radku po vycisteni
+
+Zpracovavam platformu: TikTok...
+  Nacten soubor: tiktok_ads_export.xlsx (440 radku)
+  VAROVANI (TikTok): 1 radku ma neplatne datum - odstraneno.
+  INFO (TikTok): odstraneno 1 presne duplicitnich radku.
+  -> 438 radku po vycisteni
+
+Spojovani do sjednocene tabulky...
+Celkem radku ve sjednocene tabulce: 1367 (ocekavano: 1367)
+
+Souhrn podle platformy:
+           Radku      Utrata  Konverze
+Platforma                             
+Google       569  410469.000     656.0
+Meta         360  177826.000     214.0
+TikTok       438  145358.268     180.0
+
+Vystup ulozen do: output/unified_report.csv
